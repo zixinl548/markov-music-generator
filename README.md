@@ -25,7 +25,7 @@ B most often by G).
 ## Running
 
 ```
-pip install numpy
+pip install -r requirements.txt
 python twinkle_markov.py
 ```
 
